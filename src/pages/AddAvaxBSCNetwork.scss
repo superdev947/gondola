@@ -1,0 +1,47 @@
+@import "../styles/theme";
+@import "../styles/viewports";
+
+div.avaxNetPage {
+  min-height: 100vh;
+  // background: var(--background-main);
+  background-image: url("../assets/background_mountain.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position-x: right;
+  background-position-y: bottom;
+  background-color: var(--background-main);
+
+  padding-bottom: 40px;
+  box-sizing: border-box; // Make the padding included in height calculation
+
+  .content {
+    padding-top: 24px;
+    margin: 0 auto;
+    width: 888px;
+    color: var(--text-darker);
+    @include breakpoint(lg) {
+      display: flex;
+      flex-flow: column nowrap;
+      align-items: flex-start;
+      justify-content: center;
+      margin: 0 auto;
+      width: 90%;
+    }
+  }
+
+  h3 {
+    margin-top: 40px;
+    margin-bottom: 16px;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  a {
+    color: var(--text-selected);
+  }
+
+  p {
+    line-height: 24px;
+    font-size: 18px;
+  }
+}

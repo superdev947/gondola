@@ -1,0 +1,69 @@
+@import "../styles/theme.scss";
+@import "../styles/viewports";
+
+div.poolsPage {
+  background-image: url("../assets/background_mountain.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position-x: right;
+  background-position-y: bottom;
+  background-color: var(--background-main);
+
+  min-height: 100vh;
+  // background: var(--background-main);
+  color: var(--text);
+  font-size: 16px;
+  padding-bottom: 40px;
+
+  .filters {
+    width: max-content;
+    margin: 24px auto;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    column-gap: 16px;
+    list-style: none;
+  }
+
+  .filterTab {
+    width: max-content;
+    padding: 2px 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: $medium;
+
+    &.selected {
+      background-color: white;
+      color: $text-black;
+      font-weight: $bold;
+    }
+  }
+
+  .outdated {
+    color: yellow;
+
+    &.selected {
+      background-color: yellow;
+      color: $text-black;
+    }
+  }
+
+  .content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    @include breakpoint(sm) {
+      width: 100%;
+    }
+  }
+
+  .footerDiv {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-top: 40px;
+    width: 100%;
+  }
+}
